@@ -45,7 +45,7 @@ I'll also build a new one for Realistic build, This one is meant for Minimum to 
 - Qwen 3.6 35B A3B (IQ4_XS)
 - Inkling 2 Mini (Q4_K_M, Q4_K_XL)
 - Qwen 3.8 27B (Q4_K_M, Q4_K_XL)
-### 24GB:
+#### 24GB:
 - Gemma 4 26B A4B IT (Q6_K, Q8_0)
 - Gemma 4 31B IT (Q4_K_M, Google's QAT 4-bit / Q4_K_XL)
 - Qwen 3.6 35B A3B (Q4_K_M)
